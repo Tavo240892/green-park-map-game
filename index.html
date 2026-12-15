@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Green Park and practice English
+          vocabulary, places and directions at A1 level.">
+
+    <title>Green Park | Map Game</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a href="#home" class="brand">
+                <span class="brand-icon">🌳</span>
+
+                <span>
+                    <strong>GREEN PARK</strong>
+                    <small>Map Game: Find the Place</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-controls="main-nav"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-nav" class="main-nav"
+                 aria-label="Main navigation">
+
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#neighborhood" class="nav-link">
+                    Neighborhood
+                </a>
+                <a href="#map" class="nav-link">Map</a>
+                <a href="#routes" class="nav-link">Routes</a>
+                <a href="#game" class="nav-link">Game</a>
+                <a href="#audio" class="nav-link">Audio</a>
+                <a href="#about" class="nav-link">About</a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Main application content -->
+    <main class="container main-content">
+
+        <!-- Home -->
+        <section id="home" class="page-section">
+
+            <div class="hero">
+
+                <span class="eyebrow">
+                    English I · Weeks 7 &amp; 8
+                </span>
+
+                <h1>Every place is a new adventure.</h1>
+
+                <p>
+                    Explore Green Park, discover new places
+                    and practice giving directions in English.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#map" class="btn btn-primary">
+                        Explore the map
+                    </a>
+
+                    <a href="#game" class="btn btn-outline">
+                        Play the game
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Project statistics -->
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <strong>15</strong>
+                    <span>Places</span>
+                </article>
+
+                <article class="stat-card">
+                    <strong>5</strong>
+                    <span>Routes</span>
+                </article>
+
+                <article class="stat-card">
+                    <strong>A1</strong>
+                    <span>English level</span>
+                </article>
+
+            </div>
+
+            <h2 class="section-title">Start exploring</h2>
+
+            <!-- Feature cards -->
+            <div class="features-grid">
+
+                <a href="#neighborhood" class="feature-card">
+                    <span class="feature-icon">🏘️</span>
+                    <h3>My Neighborhood</h3>
+                    <p>Discover my favorite places.</p>
+                </a>
+
+                <a href="#map" class="feature-card">
+                    <span class="feature-icon">🗺️</span>
+                    <h3>Explore Map</h3>
+                    <p>Find 15 different places.</p>
+                </a>
+
+                <a href="#routes" class="feature-card">
+                    <span class="feature-icon">🧭</span>
+                    <h3>Find Your Way</h3>
+                    <p>Follow five different routes.</p>
+                </a>
+
+                <a href="#game" class="feature-card">
+                    <span class="feature-icon">🎮</span>
+                    <h3>Map Game</h3>
+                    <p>Test your English skills.</p>
+                </a>
+
+                <a href="#audio" class="feature-card">
+                    <span class="feature-icon">🎧</span>
+                    <h3>Listen and Learn</h3>
+                    <p>Practice your pronunciation.</p>
+                </a>
+
+                <a href="#about" class="feature-card">
+                    <span class="feature-icon">📚</span>
+                    <h3>About the Project</h3>
+                    <p>Reflection and references.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Neighborhood -->
+        <section id="neighborhood"
+                 class="page-section" hidden>
+
+            <h2>My Neighborhood</h2>
+
+            <article class="content-card">
+                <p>
+                    Green Park is a quiet and beautiful
+                    neighborhood with many interesting places.
+                </p>
+
+                <p>
+                    There is a supermarket, a hospital,
+                    a school, and a library.
+                </p>
+
+                <p>
+                    The supermarket is across from my home,
+                    and the gym is next to my home.
+                </p>
+
+                <p>
+                    There is a big park between Main Street
+                    and Oak Street.
+                </p>
+
+                <p>
+                    There are also a café, a bank,
+                    a restaurant, and a subway station.
+                </p>
+
+                <p>
+                    My favorite places are the gym and the
+                    swimming pool because I like to exercise
+                    and relax.
+                </p>
+            </article>
+
+        </section>
+
+        <!-- Interactive map -->
+        <section id="map" class="page-section" hidden>
+
+            <h2>Explore the Map</h2>
+
+            <div class="content-card" id="map-container">
+                <p>Interactive map coming soon.</p>
+            </div>
+
+        </section>
+
+        <!-- Routes -->
+        <section id="routes" class="page-section" hidden>
+
+            <h2>Find Your Way</h2>
+
+            <div class="content-card" id="routes-container">
+                <p>Explore five different routes.</p>
+            </div>
+
+        </section>
+
+        <!-- Game -->
+        <section id="game" class="page-section" hidden>
+
+            <h2>Map Game: Find the Place</h2>
+
+            <div class="content-card" id="game-container">
+                <p>Read the directions and find the place.</p>
+            </div>
+
+        </section>
+
+        <!-- Oral presentation -->
+        <section id="audio" class="page-section" hidden>
+
+            <h2>Oral Presentation</h2>
+
+            <div class="content-card">
+                <h3>From my home to the library</h3>
+                <p>Audio presentation coming soon.</p>
+            </div>
+
+        </section>
+
+        <!-- Academic information -->
+        <section id="about" class="page-section" hidden>
+
+            <h2>About the Project</h2>
+
+            <article class="content-card">
+
+                <h3>Academic Information</h3>
+
+                <p>
+                    <strong>Student:</strong>
+                    Gustavo Adolfo Agudelo Salgado
+                </p>
+
+                <p>
+                    <strong>University:</strong> UNIMINUTO
+                </p>
+
+                <p>
+                    <strong>Program:</strong>
+                    Software Engineering
+                </p>
+
+                <p>
+                    <strong>Course:</strong>
+                    NRC-1213 - English I
+                </p>
+
+                <p>
+                    <strong>Teacher:</strong>
+                    Juan Pablo Alarcón Saénz
+                </p>
+
+                <p>
+                    <strong>Activity:</strong>
+                    Weeks 7 and 8
+                </p>
+
+                <p>
+                    <strong>Year:</strong> 2026
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>Green Park — Map Game</p>
+
+            <small>
+                Gustavo Agudelo · UNIMINUTO · 2026
+            </small>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
