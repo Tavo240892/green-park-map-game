@@ -14,6 +14,8 @@
 
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/app.js" defer></script>
+    <script src="js/map.js" defer></script>
+    <script src="js/routes.js" defer></script>
 </head>
 
 <body>
@@ -194,25 +196,108 @@
             </article>
 
         </section>
-
+        
         <!-- Interactive map -->
         <section id="map" class="page-section" hidden>
 
             <h2>Explore the Map</h2>
 
-            <div class="content-card" id="map-container">
-                <p>Interactive map coming soon.</p>
+            <p class="section-description">
+                Select a place to learn its name and location.
+            </p>
+
+            <div class="map-layout">
+
+                <div class="content-card map-card">
+
+                    <div id="interactive-map"
+                        class="interactive-map">
+
+                        <img src="assets/images/neighborhood.svg"
+                            alt="Map of Green Park, an imaginary
+                                neighborhood with 15 places.">
+
+                    </div>
+
+                    <p class="map-caption">
+                        Green Park is an imaginary neighborhood.
+                        The map is not to scale.
+                    </p>
+
+                </div>
+
+                <aside class="content-card place-panel"
+                    aria-live="polite">
+
+                    <span id="place-icon"
+                        class="place-icon">🏠</span>
+
+                    <h3 id="place-name">My home</h3>
+
+                    <h4>What is it?</h4>
+                    <p id="place-description"></p>
+
+                    <h4>Where is it?</h4>
+                    <p id="place-location"></p>
+
+                    <a href="#routes"
+                    class="btn btn-primary">
+                        Explore the routes
+                    </a>
+
+                </aside>
+
             </div>
 
         </section>
-
+        
         <!-- Routes -->
         <section id="routes" class="page-section" hidden>
 
             <h2>Find Your Way</h2>
 
-            <div class="content-card" id="routes-container">
-                <p>Explore five different routes.</p>
+            <p class="section-description">
+                Choose a destination and follow the directions.
+            </p>
+
+            <div class="content-card route-controls">
+
+                <label for="route-select">
+                    Select your destination:
+                </label>
+
+                <select id="route-select">
+                    <option value="supermarket">Supermarket</option>
+                    <option value="library">Library</option>
+                    <option value="hospital">Hospital</option>
+                    <option value="subway">Subway station</option>
+                    <option value="park">Green Park</option>
+                </select>
+
+            </div>
+
+            <div class="route-layout">
+
+                <div class="content-card map-card">
+
+                    <img id="route-image"
+                        class="route-image"
+                        src="assets/images/route-1.png"
+                        alt="Route from my home to the supermarket">
+
+                </div>
+
+                <article class="content-card">
+
+                    <h3 id="route-title"></h3>
+
+                    <h4>Directions</h4>
+
+                    <ol id="route-steps"
+                        class="route-steps"></ol>
+
+                </article>
+
             </div>
 
         </section>
