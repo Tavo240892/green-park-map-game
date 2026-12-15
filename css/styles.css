@@ -650,3 +650,238 @@ button:focus-visible {
         align-items: stretch;
     }
 }
+
+
+/* =========================================
+   14. MAP GAME
+   ========================================= */
+
+.game-start,
+.game-results {
+    max-width: 760px;
+    margin-inline: auto;
+    padding: clamp(25px, 5vw, 50px);
+    text-align: center;
+}
+
+.game-main-icon {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 4rem;
+}
+
+.game-start h3,
+.game-results h3 {
+    color: var(--color-dark);
+    font-size: 2rem;
+}
+
+.game-rules {
+    max-width: 380px;
+    margin: 25px auto;
+    padding: 20px;
+
+    background-color: var(--color-background);
+    border-radius: var(--radius);
+    text-align: left;
+}
+
+.game-rules p {
+    margin-bottom: 10px;
+}
+
+.game-rules p:last-child {
+    margin-bottom: 0;
+}
+
+/* Game dashboard */
+
+.game-dashboard {
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.game-dashboard-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.game-dashboard-top strong {
+    color: var(--color-primary);
+}
+
+.game-progress {
+    display: block;
+    width: 100%;
+    height: 12px;
+
+    appearance: none;
+    overflow: hidden;
+
+    border: 0;
+    border-radius: 20px;
+    background-color: var(--color-border);
+}
+
+.game-progress::-webkit-progress-bar {
+    background-color: var(--color-border);
+    border-radius: 20px;
+}
+
+.game-progress::-webkit-progress-value {
+    background-color: var(--color-primary);
+    border-radius: 20px;
+}
+
+.game-progress::-moz-progress-bar {
+    background-color: var(--color-primary);
+    border-radius: 20px;
+}
+
+/* Question card */
+
+.game-question-card {
+    margin-bottom: 20px;
+}
+
+.game-question-card h3 {
+    color: var(--color-dark);
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+}
+
+.game-question-card p {
+    color: var(--color-muted);
+}
+
+/* Game layout */
+
+.game-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr)
+                           minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+}
+
+.game-feedback-panel {
+    padding: 24px;
+}
+
+.game-feedback-panel h3 {
+    color: var(--color-dark);
+}
+
+#game-feedback {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: var(--color-background);
+}
+
+.game-feedback-panel .btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Answer feedback */
+
+#game-feedback.feedback-correct {
+    color: #166534;
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+}
+
+#game-feedback.feedback-incorrect {
+    color: #991b1b;
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+}
+
+.game-hotspot.correct,
+.game-hotspot.correct:hover {
+    background-color: rgba(22, 163, 74, 0.25);
+    border: 3px solid #16a34a;
+}
+
+.game-hotspot.incorrect,
+.game-hotspot.incorrect:hover {
+    background-color: rgba(220, 38, 38, 0.25);
+    border: 3px solid #dc2626;
+}
+
+.game-hotspot:disabled {
+    cursor: default;
+}
+
+.game-hotspot:disabled:not(.correct):not(.incorrect) {
+    background-color: transparent;
+    border-color: transparent;
+}
+
+/* Final results */
+
+.result-score {
+    margin-bottom: 15px;
+
+    color: var(--color-primary);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+}
+
+.game-result-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.game-result-stats div {
+    padding: 20px 8px;
+
+    background-color: var(--color-background);
+    border-radius: 10px;
+}
+
+.game-result-stats strong {
+    display: block;
+
+    color: var(--color-primary);
+    font-size: 1.8rem;
+}
+
+.game-result-stats span {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+.game-results .hero-actions {
+    justify-content: center;
+}
+
+/* Responsive game layout */
+
+@media (max-width: 900px) {
+
+    .game-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .game-result-stats {
+        gap: 6px;
+    }
+
+    .game-result-stats strong {
+        font-size: 1.4rem;
+    }
+
+    .game-result-stats span {
+        font-size: 0.75rem;
+    }
+
+}

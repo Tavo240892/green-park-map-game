@@ -16,6 +16,7 @@
     <script src="js/app.js" defer></script>
     <script src="js/map.js" defer></script>
     <script src="js/routes.js" defer></script>
+    <script src="js/game.js" defer></script>
 </head>
 
 <body>
@@ -301,15 +302,177 @@
             </div>
 
         </section>
-
-        <!-- Game -->
+       
+        <!-- Map Game -->
         <section id="game" class="page-section" hidden>
 
             <h2>Map Game: Find the Place</h2>
 
-            <div class="content-card" id="game-container">
-                <p>Read the directions and find the place.</p>
+            <p class="section-description">
+                Read the question and select the correct
+                place on the map.
+            </p>
+
+            <!-- Start screen -->
+            <article id="game-start"
+                    class="content-card game-start">
+
+                <span class="game-main-icon">🎮</span>
+
+                <h3>Are you ready?</h3>
+
+                <p>
+                    Explore Green Park and test your English.
+                </p>
+
+                <div class="game-rules">
+
+                    <p>📝 10 questions</p>
+                    <p>⭐ 100 points for each correct answer</p>
+                    <p>🏆 Maximum score: 1,000 points</p>
+
+                </div>
+
+                <button id="start-game"
+                        class="btn btn-primary"
+                        type="button">
+                    Start game
+                </button>
+
+            </article>
+
+            <!-- Active game -->
+            <div id="game-play" hidden>
+
+                <div class="content-card game-dashboard">
+
+                    <div class="game-dashboard-top">
+
+                        <span id="game-question-number">
+                            Question 1 of 10
+                        </span>
+
+                        <strong>
+                            Score:
+                            <span id="game-score">0</span>
+                        </strong>
+
+                    </div>
+
+                    <progress id="game-progress"
+                            class="game-progress"
+                            value="0"
+                            max="10"
+                            aria-label="Game progress">
+                    </progress>
+
+                </div>
+
+                <article class="content-card game-question-card">
+
+                    <span id="game-category"
+                        class="eyebrow">
+                        Find the Place
+                    </span>
+
+                    <h3 id="game-question"
+                        tabindex="-1">
+                    </h3>
+
+                    <p>Select the correct place on the map.</p>
+
+                </article>
+
+                <div class="game-layout">
+
+                    <div class="content-card map-card">
+
+                        <div id="game-map"
+                            class="interactive-map">
+
+                            <img src="assets/images/neighborhood.svg"
+                                alt="Green Park neighborhood map">
+
+                        </div>
+
+                    </div>
+
+                    <aside class="content-card game-feedback-panel">
+
+                        <h3>Your answer</h3>
+
+                        <div id="game-feedback"
+                            role="status"
+                            aria-live="polite">
+
+                            Select a place to answer.
+
+                        </div>
+
+                        <button id="next-question"
+                                class="btn btn-primary"
+                                type="button"
+                                hidden>
+                            Next question
+                        </button>
+
+                    </aside>
+
+                </div>
+
             </div>
+
+            <!-- Final results -->
+            <article id="game-results"
+                    class="content-card game-results"
+                    hidden>
+
+                <span class="game-main-icon">🏆</span>
+
+                <h3 id="result-heading" tabindex="-1">
+                    Game completed!
+                </h3>
+
+                <p id="result-score"
+                class="result-score">
+                </p>
+
+                <p id="result-message"></p>
+
+                <div class="game-result-stats">
+
+                    <div>
+                        <strong id="result-correct">0</strong>
+                        <span>Correct</span>
+                    </div>
+
+                    <div>
+                        <strong id="result-incorrect">0</strong>
+                        <span>Incorrect</span>
+                    </div>
+
+                    <div>
+                        <strong id="result-accuracy">0%</strong>
+                        <span>Accuracy</span>
+                    </div>
+
+                </div>
+
+                <div class="hero-actions">
+
+                    <button id="restart-game"
+                            class="btn btn-primary"
+                            type="button">
+                        Play again
+                    </button>
+
+                    <a href="#map" class="btn btn-outline">
+                        Explore the map
+                    </a>
+
+                </div>
+
+            </article>
 
         </section>
 
